@@ -10,6 +10,6 @@ MFA | Implement multi-factor authentication
 RBAC | Assign administrative roles and permissions
 Conditional Access | Configure access policies
 
-<div><hr></div><h2><span>Learning Objectives</span></h2><p><span>By completing these labs, you will gain experience with:</span></p><ul><li><p><span>Managing cloud identities and permissions</span></p></li><li><p><span>Configuring authentication and access controls</span></p></li><li><p><span>Implementing identity security</span></p></li><li><p><span>Managing Azure infrastructure</span></p></li><li><p><span>Understanding Microsoft cloud security concepts</span></p></li></ul><p><strong><span>Learn. Build. Secure. Repeat.</span></strong></p><!--EndFragment-->
+<div><hr></div><h2><span>Learning Objectives</span></h2><p><span>By completing these labs, you will gain experience with:</span></p><ul><li><p><span>Managing cloud identities and permissions</span></p></li><li><p><span>Configuring authentication and access controls</span></p></li><li><p><span>Implementing identity security</span></p></li><li><p><span>Managing Azure infrastructure</span></p></li><li><p><span>Understanding Microsoft cloud 
 </body>
 </html>
